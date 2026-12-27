@@ -6,6 +6,28 @@ A full-stack Business Intelligence dashboard designed to analyze clothing store 
 
 The Clothing Store BI Dashboard helps store owners monitor business performance through interactive charts, analytical reports, and key performance indicators (KPIs).
 
+## System Architecture
+
+The following diagram illustrates the architecture and data flow of the Clothing Store BI Dashboard.
+
+```mermaid
+flowchart TD
+    A[Store Owner / User] --> B[React.js Frontend]
+    B --> C[Axios HTTP Requests]
+    C <--> D[Express.js REST API]
+    D --> E[Node.js Backend Logic]
+    E <--> F[MongoDB Database]
+
+    F --- G[Products]
+    F --- H[Customers]
+    F --- I[Sales]
+
+    D --> J[Analytics and Reports]
+    J --> B
+    B --> K[Recharts Visualizations]
+```
+
+
 ## Key Features
 
 - Sales and revenue analysis
