@@ -50,3 +50,25 @@ To develop a centralized business intelligence dashboard that helps clothing sto
 
 Developed as an MSc Computer Science project.
 
+## Dashboard Preview
+
+### Screenshot 1
+![Dashboard 1](Screenshots/dashboard.png1.png)
+
+### Screenshot 2
+![Dashboard 2](Screenshots/dashboard.png2.png)
+
+### Screenshot 3
+![Dashboard 3](Screenshots/dashboard.png3.png)
+
+### Screenshot 4
+![Dashboard 4](Screenshots/dashboard.png4.png)
+
+### Screenshot 5
+![Dashboard 5](Screenshots/dashboard.png5.png)
+
+### Screenshot 6
+![Dashboard 6](Screenshots/dashboard.png6.png)
+
+### Screenshot 7
+![Dashboard 7](Screenshots/dashboard.png7.png)
